@@ -1,1 +1,1 @@
-Welcome to the shiro-oltu wiki!
+[Server-Develop Instruction](Server-Develop-Instruction)

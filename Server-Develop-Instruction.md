@@ -51,7 +51,7 @@
     # TokenFilter will check client's authorization code and secrect
     /oauth/token = oTokenFilter
 
-    # protection resources by ResourceFilter
+    # protect resources by ResourceFilter
     # these urls should be accessed by shiro anonymous user
     # ResourceFilter protect resources by checking client's access code
     /resources/** = oResourceFilter 

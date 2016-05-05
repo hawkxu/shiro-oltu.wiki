@@ -1,5 +1,3 @@
-# Server Develop Instruction
-
 1. in pom.xml add the following dependency node:  
     recommend using the latest version
     ```xml

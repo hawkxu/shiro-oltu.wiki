@@ -61,9 +61,9 @@
    [urls]
    # callback uri for oAuthFilter
    /shiro-oauth = oAuthFilter
-   # protect some resources and ask user login first
+   # protect some pages and ask user login first
    /account/** = authc
-   # other resources would be accessed by anonymous
+   # other pages would be accessed by anonymous
    /** = anon
    ```
 

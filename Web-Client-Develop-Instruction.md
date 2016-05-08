@@ -63,7 +63,7 @@
    /shiro-oauth = oAuthFilter
    # protect some resources and ask user login first
    /account/** = authc
-   # other resources case be accessed by anonymous
+   # other resources would be accessed by anonymous
    /** = anon
    ```
 
